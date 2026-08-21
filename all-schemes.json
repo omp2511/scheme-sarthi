@@ -1,0 +1,1034 @@
+{
+    "categories": [
+        "Agriculture",
+        "Education",
+        "Health",
+        "Housing",
+        "Women & Child",
+        "Employment",
+        "Social Welfare"
+    ],
+    "states": [
+        "Andhra Pradesh",
+        "Arunachal Pradesh",
+        "Assam",
+        "Bihar",
+        "Chhattisgarh",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram",
+        "Nagaland",
+        "Odisha",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal",
+        "Delhi",
+        "Jammu & Kashmir"
+    ],
+    "schemes": [
+        {
+            "id": 1,
+            "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+            "category": "Agriculture",
+            "state": "Central",
+            "tags": [
+                "farmer",
+                "income support",
+                "DBT"
+            ],
+            "is_new": false,
+            "launch_date": "2019-02-01",
+            "details": "A central sector scheme providing income support to all landholding farmers' families in the country to supplement their financial needs for procuring various inputs.",
+            "benefits": "Financial benefit of ₹6,000 per year per family, payable in three equal installments of ₹2,000 every four months directly into bank accounts via DBT.",
+            "eligibility": "All landholding farmers' families who have cultivable land holding in their names.",
+            "exclusions": "Institutional land holders; families with members who are current/former constitutional post holders, income tax payers, and professionals.",
+            "application_process": "Online via PM-Kisan portal or through Common Service Centers (CSCs).",
+            "application_process_steps": {
+                "step_1": "Visit the official PM-Kisan portal (pmkisan.gov.in).",
+                "step_2": "Click on 'New Farmer Registration' in the Farmers Corner.",
+                "step_3": "Enter Aadhaar Number and select the State/District.",
+                "step_4": "Fill in personal, land record, and bank account details.",
+                "step_5": "Upload scanned copies of land documents and identity proof.",
+                "step_6": "Submit and note the registration ID for tracking."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Landholding papers (Khata/Khasra)",
+                "Bank Passbook"
+            ],
+            "faq": [
+                {
+                    "q": "Is the scheme for small farmers only?",
+                    "a": "No, it covers all landholding farmer families."
+                }
+            ],
+            "sources_and_references": "https://pmkisan.gov.in/",
+            "apply_link": "https://pmkisan.gov.in/RegistrationFormNew.aspx",
+            "feedback": "pmkisan-ict@gov.in"
+        },
+        {
+            "id": 2,
+            "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+            "category": "Agriculture",
+            "state": "Central",
+            "tags": [
+                "crop insurance",
+                "farmer",
+                "risk"
+            ],
+            "is_new": false,
+            "launch_date": "2016-01-18",
+            "details": "Government-sponsored crop insurance scheme that provides financial support to farmers suffering crop loss/damage due to unforeseen events.",
+            "benefits": "Farmers pay a low premium: 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops. Full sum insured coverage for crop losses.",
+            "eligibility": "All farmers including sharecroppers and tenant farmers growing notified crops in notified areas.",
+            "exclusions": "Losses due to war, nuclear risks, malicious damage, theft or grazing by domestic animals.",
+            "application_process": "Apply through the PMFBY portal, banks, or Insurance Company representatives.",
+            "application_process_steps": {
+                "step_1": "Go to the PMFBY portal and click on 'Farmer Corner'.",
+                "step_2": "Login with mobile number or create a new guest account.",
+                "step_3": "Select the State, Scheme, and Season (Kharif/Rabi).",
+                "step_4": "Fill in bank details, land information, and the crop to be insured.",
+                "step_5": "Upload the Sowing Certificate and Land Records.",
+                "step_6": "Pay the insurance premium online."
+            },
+            "documents_required": [
+                "Aadhaar Number",
+                "Land Records (RoR)",
+                "Sowing Certificate",
+                "Cancelled Cheque"
+            ],
+            "faq": [
+                {
+                    "q": "What is the time limit for reporting localized calamity?",
+                    "a": "Within 72 hours of the event."
+                }
+            ],
+            "sources_and_references": "https://pmfby.gov.in/",
+            "apply_link": "https://pmfby.gov.in/farmerLogin",
+            "feedback": "1800-180-1551"
+        },
+        {
+            "id": 3,
+            "name": "Kisan Credit Card (KCC)",
+            "category": "Agriculture",
+            "state": "Central",
+            "tags": [
+                "credit",
+                "loan",
+                "farmer"
+            ],
+            "is_new": false,
+            "launch_date": "1998-08-01",
+            "details": "A credit delivery mechanism that provides timely and adequate credit to farmers for their cultivation and other needs at low interest rates.",
+            "benefits": "Low interest rates (effectively 4% with prompt repayment subvention); flexible repayment based on harvest seasons.",
+            "eligibility": "All farmers, including tenant farmers, sharecroppers, and SHGs.",
+            "exclusions": "Wilful defaulters or those without valid land cultivation rights.",
+            "application_process": "Applications can be submitted at any commercial, rural, or cooperative bank.",
+            "application_process_steps": {
+                "step_1": "Visit the bank branch or official bank website.",
+                "step_2": "Fill out the KCC application form with land and crop details.",
+                "step_3": "Submit ID proof, address proof, and landholding documents.",
+                "step_4": "Bank verifies documents and carries out field verification.",
+                "step_5": "KCC is issued with a specific credit limit for 5 years."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Land Record (7/12, RoR)",
+                "Passport size photos",
+                "Voter ID / PAN"
+            ],
+            "faq": [
+                {
+                    "q": "Is collateral required for KCC?",
+                    "a": "No collateral is required for loans up to ₹1.6 lakh."
+                }
+            ],
+            "sources_and_references": "https://www.rbi.org.in/",
+            "apply_link": "https://www.pmkisan.gov.in/ApplyForKcc.aspx",
+            "feedback": "Contact the branch manager or lead bank office."
+        },
+        {
+            "id": 4,
+            "name": "PM Poshan Shakti Nirman (Mid-Day Meal Scheme)",
+            "category": "Education",
+            "state": "Central",
+            "tags": [
+                "school",
+                "nutrition",
+                "children",
+                "meal"
+            ],
+            "is_new": false,
+            "launch_date": "1995-08-15",
+            "details": "A centrally sponsored scheme that provides hot cooked meals to all children studying in government and government-aided schools to improve nutritional levels and encourage school attendance.",
+            "benefits": "One nutritious meal per day to all students in Class I–VIII. Helps retain children in school and reduces dropout rates.",
+            "eligibility": "All children enrolled in Classes I to VIII in Government, Government-aided, and Local Body schools.",
+            "exclusions": "Private unaided schools.",
+            "application_process": "Automatic enrollment for all children in eligible schools. No separate application required.",
+            "application_process_steps": {
+                "step_1": "Enroll your child in a government or government-aided school.",
+                "step_2": "The school authorities register the child in the national database.",
+                "step_3": "Meals are served daily during school hours.",
+                "step_4": "School Management Committees (SMCs) monitor meal quality."
+            },
+            "documents_required": [
+                "School Enrollment Certificate",
+                "Aadhaar Card of Child"
+            ],
+            "faq": [
+                {
+                    "q": "Is this scheme available in private schools?",
+                    "a": "No, it is only for government and government-aided schools."
+                }
+            ],
+            "sources_and_references": "https://pmposhan.education.gov.in/",
+            "apply_link": "https://pmposhan.education.gov.in/",
+            "feedback": "mdm-hrd@gov.in"
+        },
+        {
+            "id": 5,
+            "name": "National Scholarship Portal (NSP)",
+            "category": "Education",
+            "state": "Central",
+            "tags": [
+                "scholarship",
+                "student",
+                "minority",
+                "merit"
+            ],
+            "is_new": false,
+            "launch_date": "2015-07-01",
+            "details": "A unified platform to apply for various central and state government scholarships for students from pre-matric to PhD level.",
+            "benefits": "Scholarships ranging from ₹500 to ₹20,000 per month depending on level and category. Covers tuition, maintenance, and books.",
+            "eligibility": "Students from Class 1 to PhD level; priority to SC/ST/OBC/Minority/EWS categories. Family income limits vary by scheme.",
+            "exclusions": "Students already receiving full central/state government scholarships from other sources.",
+            "application_process": "Online registration and application on the NSP portal.",
+            "application_process_steps": {
+                "step_1": "Visit scholarships.gov.in and click 'New Registration'.",
+                "step_2": "Select your state and verify mobile/Aadhaar.",
+                "step_3": "Fill in the application form with academic and personal details.",
+                "step_4": "Upload documents: marksheets, income certificate, caste certificate.",
+                "step_5": "Submit form and note the application ID.",
+                "step_6": "Application is verified by school/institution, then by district, then state."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Marksheet of previous exam",
+                "Income Certificate",
+                "Caste Certificate",
+                "Bank Passbook",
+                "Bonafide Certificate"
+            ],
+            "faq": [
+                {
+                    "q": "Can a student apply for multiple scholarships?",
+                    "a": "A student can apply for multiple scholarships but can receive only one at a time."
+                }
+            ],
+            "sources_and_references": "https://scholarships.gov.in/",
+            "apply_link": "https://scholarships.gov.in/fresh/loginPage",
+            "feedback": "helpdesk@nsp.gov.in"
+        },
+        {
+            "id": 6,
+            "name": "Samagra Shiksha Abhiyan",
+            "category": "Education",
+            "state": "Central",
+            "tags": [
+                "school education",
+                "infrastructure",
+                "quality"
+            ],
+            "is_new": false,
+            "launch_date": "2018-04-01",
+            "details": "An integrated scheme for school education covering pre-school to senior secondary level, aiming to ensure inclusive and equitable quality education.",
+            "benefits": "Free textbooks, uniforms (₹600/year for girls in Classes I–VIII), stipend for CWSN students, free school bags.",
+            "eligibility": "All children from pre-primary to Class XII enrolled in government schools.",
+            "exclusions": "Students in private unaided schools.",
+            "application_process": "Implemented through state governments and school authorities automatically.",
+            "application_process_steps": {
+                "step_1": "Enroll child in a government school.",
+                "step_2": "Register with local Block Education Office.",
+                "step_3": "Benefits are distributed through the school directly."
+            },
+            "documents_required": [
+                "Birth Certificate",
+                "Aadhaar Card",
+                "School Transfer Certificate"
+            ],
+            "faq": [
+                {
+                    "q": "What is CWSN?",
+                    "a": "Children With Special Needs (CWSN) receive extra support including escorts and aids."
+                }
+            ],
+            "sources_and_references": "https://samagra.education.gov.in/",
+            "apply_link": "https://samagra.education.gov.in/",
+            "feedback": "samagra@education.gov.in"
+        },
+        {
+            "id": 7,
+            "name": "Atal Innovation Mission - ATL",
+            "category": "Education",
+            "state": "Central",
+            "tags": [
+                "innovation",
+                "STEM",
+                "tinkering",
+                "school"
+            ],
+            "is_new": true,
+            "launch_date": "2016-01-16",
+            "details": "Atal Tinkering Labs (ATL) are workspaces to foster curiosity, creativity, and innovation in young minds through design thinking using modern technology tools.",
+            "benefits": "One-time establishment cost of ₹10 Lakh and ₹10 Lakh operational expenses over 5 years per school. Access to 3D printers, robotics kits, and more.",
+            "eligibility": "Schools (Government and Private) from Class VI to XII across India.",
+            "exclusions": "Schools with less than 200 students or inadequate space.",
+            "application_process": "Online application on the AIM-AIC portal.",
+            "application_process_steps": {
+                "step_1": "Visit aim.gov.in/atl and click 'Apply for ATL'.",
+                "step_2": "School principal registers the school.",
+                "step_3": "Fill out application with infrastructure and teacher details.",
+                "step_4": "Selection based on criteria by Atal Innovation Mission team.",
+                "step_5": "Shortlisted schools are allocated funds."
+            },
+            "documents_required": [
+                "School Registration Certificate",
+                "Aadhaar of Principal",
+                "Infrastructure proof"
+            ],
+            "faq": [
+                {
+                    "q": "How many ATLs are there?",
+                    "a": "Over 10,000 ATLs have been set up across India."
+                }
+            ],
+            "sources_and_references": "https://aim.gov.in/",
+            "apply_link": "https://aim.gov.in/atl.php",
+            "feedback": "atl@aim.gov.in"
+        },
+        {
+            "id": 8,
+            "name": "Eklavya Model Residential Schools (EMRS)",
+            "category": "Education",
+            "state": "Central",
+            "tags": [
+                "tribal",
+                "residential",
+                "ST",
+                "school"
+            ],
+            "is_new": false,
+            "launch_date": "1997-01-01",
+            "details": "Residential schools for Scheduled Tribe (ST) children in remote areas to provide quality education equivalent to Navodaya schools.",
+            "benefits": "Free residential education, food, clothing, and vocational training. Preparation for competitive exams.",
+            "eligibility": "ST students from Classes VI to XII in sub-plan areas with >50% tribal population.",
+            "exclusions": "Non-tribal students.",
+            "application_process": "Through State Tribal Welfare Departments or EMRS directly.",
+            "application_process_steps": {
+                "step_1": "Contact the nearest EMRS or State Tribal Welfare office.",
+                "step_2": "Fill in the application with caste/tribe certificate.",
+                "step_3": "Appear for the entrance exam conducted by the school.",
+                "step_4": "Selected students get admission with all facilities free."
+            },
+            "documents_required": [
+                "ST Certificate",
+                "Birth Certificate",
+                "Residence Certificate"
+            ],
+            "faq": [
+                {
+                    "q": "Is there a fee?",
+                    "a": "No, education and all amenities are completely free."
+                }
+            ],
+            "sources_and_references": "https://emrs.tribal.gov.in/",
+            "apply_link": "https://emrs.tribal.gov.in/",
+            "feedback": "Contact the nearest State Tribal Welfare Department."
+        },
+        {
+            "id": 9,
+            "name": "Pradhan Mantri Jan Arogya Yojana (PM-JAY / Ayushman Bharat)",
+            "category": "Health",
+            "state": "Central",
+            "tags": [
+                "health insurance",
+                "hospitalization",
+                "free treatment"
+            ],
+            "is_new": false,
+            "launch_date": "2018-09-23",
+            "details": "World's largest government-funded health insurance scheme providing health cover of ₹5 lakh per family per year for secondary and tertiary care hospitalization.",
+            "benefits": "Health insurance of ₹5 lakh per family per year. Covers pre-existing diseases from day 1. No restriction on family size.",
+            "eligibility": "Families identified as per the Socio-Economic Caste Census (SECC) 2011 and existing RSBY beneficiaries.",
+            "exclusions": "OPD consultations, drug purchase, and diagnostics outside the package.",
+            "application_process": "Beneficiaries are pre-identified using SECC data. Check eligibility via PM-JAY portal.",
+            "application_process_steps": {
+                "step_1": "Visit pmjay.gov.in and click 'Am I Eligible'.",
+                "step_2": "Enter mobile number and OTP to check status.",
+                "step_3": "If eligible, visit nearest empanelled hospital.",
+                "step_4": "Present Aadhaar or ration card for verification.",
+                "step_5": "Ayushman Card is issued and treatment begins at no cost."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Ration Card",
+                "Mobile Number linked to Aadhaar"
+            ],
+            "faq": [
+                {
+                    "q": "Can I get cashless treatment anywhere?",
+                    "a": "Yes, at any empanelled government or private hospital."
+                }
+            ],
+            "sources_and_references": "https://pmjay.gov.in/",
+            "apply_link": "https://beneficiary.nha.gov.in/",
+            "feedback": "14555"
+        },
+        {
+            "id": 10,
+            "name": "Janani Suraksha Yojana (JSY)",
+            "category": "Health",
+            "state": "Central",
+            "tags": [
+                "maternal health",
+                "women",
+                "delivery",
+                "pregnancy"
+            ],
+            "is_new": false,
+            "launch_date": "2005-04-12",
+            "details": "A safe motherhood intervention promoting institutional delivery among poor pregnant women to reduce maternal and neonatal mortality.",
+            "benefits": "Cash assistance: ₹1,400 in rural areas and ₹1,000 in urban areas for BPL pregnant women on institutional delivery.",
+            "eligibility": "Pregnant women below the poverty line delivering in government health centers.",
+            "exclusions": "Women not covered under BPL or who deliver outside empanelled institutions.",
+            "application_process": "Register at the nearest Sub-Centre, PHC, CHC or District Hospital during pregnancy.",
+            "application_process_steps": {
+                "step_1": "Visit the nearest Anganwadi or ASHA worker during pregnancy.",
+                "step_2": "Register for ANC at the nearest Primary Health Centre.",
+                "step_3": "ASHA worker accompanies the woman for institutional delivery.",
+                "step_4": "Post-delivery cash incentive is paid to the mother and ASHA worker."
+            },
+            "documents_required": [
+                "BPL Card",
+                "Aadhaar Card",
+                "Bank Passbook"
+            ],
+            "faq": [
+                {
+                    "q": "Is ASHA assistance mandatory?",
+                    "a": "No, but ASHA workers are encouraged to accompany and both receive benefits."
+                }
+            ],
+            "sources_and_references": "https://nhm.gov.in/",
+            "apply_link": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=841&lid=309",
+            "feedback": "104 (Health Helpline)"
+        },
+        {
+            "id": 11,
+            "name": "National Health Mission (NHM)",
+            "category": "Health",
+            "state": "Central",
+            "tags": [
+                "rural health",
+                "infrastructure",
+                "ASHA"
+            ],
+            "is_new": false,
+            "launch_date": "2013-05-01",
+            "details": "An umbrella program strengthening health systems, covering National Rural Health Mission (NRHM) and National Urban Health Mission (NUHM).",
+            "benefits": "Free essential medicines, diagnostics, free emergency services, reduced out-of-pocket health expenditure.",
+            "eligibility": "All citizens, with priority to BPL, SC/ST, and rural populations.",
+            "exclusions": "Not applicable for full private hospital admissions.",
+            "application_process": "Automatic enrollment through public health system.",
+            "application_process_steps": {
+                "step_1": "Visit nearest Sub-Centre or PHC for health services.",
+                "step_2": "ASHA workers provide community-level health services and referrals.",
+                "step_3": "Avail free diagnostics and medicines at government hospitals."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "BPL Card (if applicable)"
+            ],
+            "faq": [
+                {
+                    "q": "What is ASHA?",
+                    "a": "ASHA (Accredited Social Health Activist) is a trained woman community health worker."
+                }
+            ],
+            "sources_and_references": "https://nhm.gov.in/",
+            "apply_link": "https://nhm.gov.in/",
+            "feedback": "1800-180-1104"
+        },
+        {
+            "id": 12,
+            "name": "Pradhan Mantri Awas Yojana - Urban (PMAY-U)",
+            "category": "Housing",
+            "state": "Central",
+            "tags": [
+                "housing",
+                "EWS",
+                "LIG",
+                "urban",
+                "home loan"
+            ],
+            "is_new": false,
+            "launch_date": "2015-06-25",
+            "details": "Mission to provide affordable housing to urban poor with a target of building 2 crore houses by 2024 under the 'Housing for All' initiative.",
+            "benefits": "Interest subsidy up to ₹2.67 lakh on home loans. Credit Linked Subsidy up to 6.5% on loans.",
+            "eligibility": "EWS (annual income ≤₹3 lakh), LIG (₹3-6 lakh), MIG-I (₹6-12 lakh), MIG-II (₹12-18 lakh) categories.",
+            "exclusions": "Families who already own a pucca house in India.",
+            "application_process": "Apply through the PMAY Urban portal or at nearest Common Service Centre.",
+            "application_process_steps": {
+                "step_1": "Visit pmaymis.gov.in and click 'Citizen Assessment'.",
+                "step_2": "Select the appropriate benefit component.",
+                "step_3": "Enter Aadhaar Number for verification.",
+                "step_4": "Fill in the form with personal, income, and property details.",
+                "step_5": "Submit and note the application number.",
+                "step_6": "Track status online or at the nearest ULB."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Income Certificate",
+                "Bank Passbook",
+                "Property documents"
+            ],
+            "faq": [
+                {
+                    "q": "Can the subsidy be availed on an existing loan?",
+                    "a": "Yes, for loans taken from 01.01.2017 onwards."
+                }
+            ],
+            "sources_and_references": "https://pmaymis.gov.in/",
+            "apply_link": "https://pmaymis.gov.in/",
+            "feedback": "1800-11-6163"
+        },
+        {
+            "id": 13,
+            "name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+            "category": "Housing",
+            "state": "Central",
+            "tags": [
+                "housing",
+                "rural",
+                "BPL",
+                "gramin"
+            ],
+            "is_new": false,
+            "launch_date": "2016-11-20",
+            "details": "Rural housing scheme providing financial assistance to Below Poverty Line (BPL) rural households for construction of a pucca house.",
+            "benefits": "₹1.20 lakh in plains and ₹1.30 lakh in hilly/difficult areas. Connected with MGNREGS for labour wages and Ujjwala, SBM for toilet/LPG connections.",
+            "eligibility": "Rural homeless or kutcha/dilapidated house owners, as per SECC 2011 data.",
+            "exclusions": "Households already having a pucca house and not covered under SECC data.",
+            "application_process": "Beneficiaries are identified through SECC 2011 data by Gram Panchayats.",
+            "application_process_steps": {
+                "step_1": "Check eligibility through AwaasSoft portal or at Gram Panchayat.",
+                "step_2": "Gram Sabha verifies and approves the beneficiary list.",
+                "step_3": "Funds are transferred directly to beneficiary's bank account in installments.",
+                "step_4": "Construction is monitored through geo-tagged photographs."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Bank Passbook",
+                "SECC ID",
+                "Land ownership proof"
+            ],
+            "faq": [
+                {
+                    "q": "How long does it take to get the house?",
+                    "a": "Typically 12-18 months from approval to completion."
+                }
+            ],
+            "sources_and_references": "https://pmayg.nic.in/",
+            "apply_link": "https://pmayg.nic.in/",
+            "feedback": "1800-11-6446"
+        },
+        {
+            "id": 14,
+            "name": "Beti Bachao Beti Padhao (BBBP)",
+            "category": "Women & Child",
+            "state": "Central",
+            "tags": [
+                "girl child",
+                "education",
+                "women empowerment"
+            ],
+            "is_new": false,
+            "launch_date": "2015-01-22",
+            "details": "A national campaign to address the issue of declining Child Sex Ratio (CSR) and promote welfare of girl children through prevention, awareness, and education.",
+            "benefits": "Financial support for education, awareness campaigns, scholarships for girls, community support programs.",
+            "eligibility": "Girls from birth to 18 years of age, especially in low Child Sex Ratio districts.",
+            "exclusions": "No exclusions for girl child participation.",
+            "application_process": "Register at Anganwadi Centre or District Magistrate office.",
+            "application_process_steps": {
+                "step_1": "Visit the nearest Anganwadi Centre.",
+                "step_2": "Register the birth of the girl child.",
+                "step_3": "ASHA/Anganwadi worker provides guidance on education benefits.",
+                "step_4": "Avail Sukanya Samriddhi Yojana for savings."
+            },
+            "documents_required": [
+                "Birth Certificate",
+                "Aadhaar Card of Child & Parent"
+            ],
+            "faq": [
+                {
+                    "q": "Is Sukanya Samriddhi Yojana part of BBBP?",
+                    "a": "Yes, SSY is the savings component under BBBP."
+                }
+            ],
+            "sources_and_references": "https://wcd.nic.in/bbbp-schemes",
+            "apply_link": "https://wcd.nic.in/",
+            "feedback": "1800-11-0001"
+        },
+        {
+            "id": 15,
+            "name": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+            "category": "Employment",
+            "state": "Central",
+            "tags": [
+                "employment",
+                "rural",
+                "job guarantee",
+                "wage"
+            ],
+            "is_new": false,
+            "launch_date": "2006-02-02",
+            "details": "Guarantees 100 days of wage employment in a financial year to every rural household whose adult members volunteer to do unskilled manual work.",
+            "benefits": "100 days of guaranteed employment per household per year. Wages paid within 15 days. Unemployment allowance if work not provided.",
+            "eligibility": "Any adult member of a rural household willing to do unskilled manual work.",
+            "exclusions": "Urban households.",
+            "application_process": "Register at the Gram Panchayat and obtain a Job Card.",
+            "application_process_steps": {
+                "step_1": "Submit application to the Gram Panchayat for Job Card.",
+                "step_2": "Job Card is issued within 15 days.",
+                "step_3": "Submit a written/oral application for work to Gram Panchayat.",
+                "step_4": "Work must be provided within 15 days of application.",
+                "step_5": "Wages are transferred directly to the bank account."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Bank Passbook",
+                "Photograph",
+                "Residence Proof"
+            ],
+            "faq": [
+                {
+                    "q": "What if work is not provided within 15 days?",
+                    "a": "You get an unemployment allowance for days work was not provided."
+                }
+            ],
+            "sources_and_references": "https://nrega.nic.in/",
+            "apply_link": "https://nrega.nic.in/MGNREGA_new/Nrega_home.aspx",
+            "feedback": "1800-111-555"
+        },
+        {
+            "id": 16,
+            "name": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi)",
+            "category": "Employment",
+            "state": "Central",
+            "tags": [
+                "street vendor",
+                "micro credit",
+                "urban livelihood"
+            ],
+            "is_new": true,
+            "launch_date": "2020-06-01",
+            "details": "A micro-credit scheme for street vendors to provide affordable collateral-free working capital loans to restart livelihoods affected by COVID-19.",
+            "benefits": "Initial working capital loan of ₹10,000, followed by ₹20,000 and ₹50,000 on timely repayment. Cashback on digital transactions.",
+            "eligibility": "Street vendors who were vending in urban areas as on or before 24.03.2020.",
+            "exclusions": "Street vendors in rural areas or those not with a Certificate of Vending.",
+            "application_process": "Apply through PM SVANidhi portal, SIDBI, or through empanelled Micro Finance Institutions.",
+            "application_process_steps": {
+                "step_1": "Visit pmsvanidhi.mohua.gov.in or nearest SIDBI office.",
+                "step_2": "Verify eligibility using Aadhaar and Vending Certificate.",
+                "step_3": "Apply for the initial ₹10,000 loan.",
+                "step_4": "Loan is approved and disbursed by empanelled lender.",
+                "step_5": "Repay on time to avail enhanced next loan."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Certificate of Vending / Letter of Recommendation",
+                "Bank Account"
+            ],
+            "faq": [
+                {
+                    "q": "Is there any collateral required?",
+                    "a": "No, these are collateral-free loans."
+                }
+            ],
+            "sources_and_references": "https://pmsvanidhi.mohua.gov.in/",
+            "apply_link": "https://pmsvanidhi.mohua.gov.in/Schemes/Registerscheme",
+            "feedback": "1800-11-1979"
+        },
+        {
+            "id": 17,
+            "name": "National Social Assistance Programme (NSAP)",
+            "category": "Social Welfare",
+            "state": "Central",
+            "tags": [
+                "pension",
+                "widow",
+                "disability",
+                "elderly"
+            ],
+            "is_new": false,
+            "launch_date": "1995-08-15",
+            "details": "A welfare programme providing social assistance to poor households in cases of old age, death of breadwinner, or maternity using DBT.",
+            "benefits": "Monthly pension: ₹200-₹500 (Indira Gandhi Old Age Pension), ₹300 (Widow Pension), ₹300 (Disability Pension).",
+            "eligibility": "BPL households; persons above 60 years, widows aged 40-79, disabled persons with 80%+ disability.",
+            "exclusions": "APL families or those receiving any other government pension.",
+            "application_process": "Apply at Block Development Office (BDO) or online through state social welfare portal.",
+            "application_process_steps": {
+                "step_1": "Visit the nearest BDO office or state social welfare portal.",
+                "step_2": "Fill the application form for the relevant component (Old Age/Widow/Disability).",
+                "step_3": "Submit with BPL certificate and relevant proof.",
+                "step_4": "Verification by village-level officials.",
+                "step_5": "Pension is released to bank account monthly after approval."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "BPL Certificate",
+                "Age Proof",
+                "Bank Passbook",
+                "Widow/Disability Certificate"
+            ],
+            "faq": [
+                {
+                    "q": "Is NSAP pension different from state pension?",
+                    "a": "Yes, states often top up NSAP amounts with their own state share."
+                }
+            ],
+            "sources_and_references": "https://nsap.nic.in/",
+            "apply_link": "https://nsap.nic.in/",
+            "feedback": "Contact the Block Development Officer."
+        },
+        {
+            "id": 18,
+            "name": "Maharashtra Swadhar Yojana",
+            "category": "Education",
+            "state": "Maharashtra",
+            "tags": [
+                "scholarship",
+                "SC students",
+                "hostel",
+                "Maharashtra"
+            ],
+            "is_new": true,
+            "launch_date": "2018-01-01",
+            "details": "Provides financial assistance to SC and Nav-Buddha students studying in Classes XI and above who are unable to get admission in government hostels.",
+            "benefits": "₹51,000 per year covering boarding (₹28,000), lodging (₹15,000), and other expenses (₹8,000) for non-professional courses.",
+            "eligibility": "SC/Nav-Buddha students in Maharashtra; family income below ₹2.5 lakh; not residing in government hostel.",
+            "exclusions": "Students already in government hostels or with family income above ₹2.5 lakh.",
+            "application_process": "Apply online through Maharashtra's Aamchi Shala portal or MahaDBT portal.",
+            "application_process_steps": {
+                "step_1": "Visit mahadbt.maharashtra.gov.in.",
+                "step_2": "Register and login with Aadhaar-linked mobile.",
+                "step_3": "Select 'Swadhar Yojana' and fill the application form.",
+                "step_4": "Upload caste certificate, income certificate, and bonafide.",
+                "step_5": "Submit and track application status online."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Caste Certificate",
+                "Income Certificate",
+                "Bonafide from Institution",
+                "Bank Passbook"
+            ],
+            "faq": [
+                {
+                    "q": "Is this only for Maharashtra students?",
+                    "a": "Yes, only for students domiciled in Maharashtra."
+                }
+            ],
+            "sources_and_references": "https://mahadbt.maharashtra.gov.in/",
+            "apply_link": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData",
+            "feedback": "1800-120-8040"
+        },
+        {
+            "id": 19,
+            "name": "Rajasthan Mukhyamantri Rajshri Yojana",
+            "category": "Women & Child",
+            "state": "Rajasthan",
+            "tags": [
+                "girl child",
+                "Rajasthan",
+                "education benefit"
+            ],
+            "is_new": true,
+            "launch_date": "2016-06-01",
+            "details": "A Rajasthan state scheme to promote birth, upbringing, and education of girl children and to change society's attitude towards girls by providing financial incentives.",
+            "benefits": "Total benefit of ₹50,000 in 6 installments: ₹2,500 at birth, ₹2,500 post-vaccination, ₹4,000 at school entry (Class I), ₹5,000 (Class VI), ₹11,000 (Class X), ₹25,000 (Class XII).",
+            "eligibility": "Girl children born after 01.06.2016 in Rajasthan government hospitals; Rajasthan domicile required.",
+            "exclusions": "Girls born in private hospitals or outside Rajasthan.",
+            "application_process": "Register at the hospital at time of birth; subsequent installments through school.",
+            "application_process_steps": {
+                "step_1": "Deliver at a government health facility in Rajasthan.",
+                "step_2": "Registration is done by ASHA worker and hospital staff.",
+                "step_3": "Bhamashah Card (now Jan Aadhaar) linking is mandatory for transfers.",
+                "step_4": "Subsequent installments are tracked through school enrollment."
+            },
+            "documents_required": [
+                "Birth Certificate",
+                "Jan Aadhaar / Bhamashah Card",
+                "Aadhaar Card of Mother"
+            ],
+            "faq": [
+                {
+                    "q": "What if a family has more than 2 girls?",
+                    "a": "Benefit is available for up to 2 girls per family."
+                }
+            ],
+            "sources_and_references": "https://wcd.rajasthan.gov.in/",
+            "apply_link": "https://jansoochna.rajasthan.gov.in/",
+            "feedback": "181 (Jan Soochna)"
+        },
+        {
+            "id": 20,
+            "name": "Tamil Nadu Chief Minister's Breakfast Scheme",
+            "category": "Education",
+            "state": "Tamil Nadu",
+            "tags": [
+                "nutrition",
+                "school",
+                "Tamil Nadu",
+                "breakfast"
+            ],
+            "is_new": true,
+            "launch_date": "2023-09-15",
+            "details": "Provides free nutritious breakfast to government school students from Classes I to V to combat hunger and improve concentration and attendance.",
+            "benefits": "Free breakfast (semolina, milk, rice items) every school day for all government school children in Classes I-V.",
+            "eligibility": "All children in Classes I to V enrolled in Tamil Nadu government schools.",
+            "exclusions": "Children in private or private-aided schools.",
+            "application_process": "Automatic for enrolled students. No separate application required.",
+            "application_process_steps": {
+                "step_1": "Enroll child in a Tamil Nadu government school.",
+                "step_2": "Breakfast is served automatically every school day."
+            },
+            "documents_required": [
+                "School Enrollment Proof"
+            ],
+            "faq": [
+                {
+                    "q": "Is this scheme available in Chennai only?",
+                    "a": "No, it covers all government schools across Tamil Nadu."
+                }
+            ],
+            "sources_and_references": "https://www.tnschools.gov.in/",
+            "apply_link": "https://www.tnschools.gov.in/",
+            "feedback": "044-28512002"
+        },
+        {
+            "id": 21,
+            "name": "Uttar Pradesh Kanya Sumangala Yojana",
+            "category": "Women & Child",
+            "state": "Uttar Pradesh",
+            "tags": [
+                "girl child",
+                "UP",
+                "education incentive",
+                "women"
+            ],
+            "is_new": true,
+            "launch_date": "2019-04-01",
+            "details": "A UP state scheme providing financial assistance to girl children and women for education and empowerment to deter female infanticide.",
+            "benefits": "Total of ₹15,000 per girl in 6 stages: ₹2,000 at birth, ₹1,000 at vaccination, ₹2,000 at Class I, ₹2,000 at Class VI, ₹3,000 at Class IX, ₹5,000 at graduation enrollment.",
+            "eligibility": "Family domiciled in UP; annual family income ≤ ₹3 lakh; maximum 2 girls per family.",
+            "exclusions": "Families with more than 2 children after violation of family norms.",
+            "application_process": "Apply online at mksy.up.gov.in.",
+            "application_process_steps": {
+                "step_1": "Visit mksy.up.gov.in and click 'Citizen Service Portal'.",
+                "step_2": "Register with mobile number linked to Aadhaar.",
+                "step_3": "Fill application for the appropriate stage.",
+                "step_4": "Upload birth certificate, income certificate, and school enrollment.",
+                "step_5": "Benefits transferred to mother's bank account via DBT."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Birth Certificate",
+                "Income Certificate",
+                "Bank Passbook",
+                "School Documents"
+            ],
+            "faq": [
+                {
+                    "q": "Can we apply for a child born before 2019?",
+                    "a": "Only for installments from the stage when the scheme was applied; birth-stage not applicable for pre-2019 births."
+                }
+            ],
+            "sources_and_references": "https://mksy.up.gov.in/",
+            "apply_link": "https://mksy.up.gov.in/women_welfare/citizen/guest_login.php",
+            "feedback": "1800-180-5353"
+        },
+        {
+            "id": 22,
+            "name": "Kerala Vidyakiranam Scheme",
+            "category": "Education",
+            "state": "Kerala",
+            "tags": [
+                "scholarship",
+                "Kerala",
+                "disability",
+                "student"
+            ],
+            "is_new": false,
+            "launch_date": "2014-01-01",
+            "details": "Kerala state scheme providing scholarships to students with disability who are pursuing education at various levels in government/aided institutions.",
+            "benefits": "Monthly scholarship ranging from ₹250 to ₹1,000 plus ₹2,000 lump sum annually for students with disabilities.",
+            "eligibility": "Students with 40%+ disability, studying in Kerala government/aided schools or colleges.",
+            "exclusions": "Students in private unaided institutions.",
+            "application_process": "Apply through the Kerala Social Welfare Department portal.",
+            "application_process_steps": {
+                "step_1": "Visit the Kerala Social Welfare Department website.",
+                "step_2": "Register and fill the scholarship application.",
+                "step_3": "Upload disability certificate and academic documents.",
+                "step_4": "Verification by department officials."
+            },
+            "documents_required": [
+                "Disability Certificate",
+                "Aadhaar Card",
+                "Income Certificate",
+                "School Enrollment Proof"
+            ],
+            "faq": [
+                {
+                    "q": "What type of disabilities are covered?",
+                    "a": "All 21 categories of disabilities as defined under RPWD Act 2016."
+                }
+            ],
+            "sources_and_references": "https://swd.kerala.gov.in/",
+            "apply_link": "https://swd.kerala.gov.in/",
+            "feedback": "0471-2302205"
+        },
+        {
+            "id": 23,
+            "name": "Gujarat Mukhyamantri Mahila Utkarsh Yojana",
+            "category": "Employment",
+            "state": "Gujarat",
+            "tags": [
+                "women",
+                "self-help group",
+                "micro credit",
+                "Gujarat"
+            ],
+            "is_new": true,
+            "launch_date": "2020-09-17",
+            "details": "Provides interest-free loans up to ₹1 lakh to women Self-Help Groups (SHGs) in both urban and rural areas in Gujarat for livelihood promotion.",
+            "benefits": "Interest-free loan of ₹1 lakh per SHG member (part of group loan). Government pays the interest.",
+            "eligibility": "Women members of existing SHGs with at least 6 months operation; Gujarat domicile.",
+            "exclusions": "SHGs formed after the scheme launch date without sufficient track record.",
+            "application_process": "Apply through the nearest District Rural/Urban Development Authority.",
+            "application_process_steps": {
+                "step_1": "Form or join an SHG of 10-15 women.",
+                "step_2": "Ensure SHG has a bank account and 6+ months activity record.",
+                "step_3": "Apply through DRDA or DUDA.",
+                "step_4": "Bank provides the loan; government pays interest directly to bank."
+            },
+            "documents_required": [
+                "SHG Registration Certificate",
+                "Aadhaar Card",
+                "Bank Account of SHG"
+            ],
+            "faq": [
+                {
+                    "q": "Who bears the interest?",
+                    "a": "The Gujarat government bears the interest; members repay only principal."
+                }
+            ],
+            "sources_and_references": "https://gujaratindia.gov.in/",
+            "apply_link": "https://gujaratindia.gov.in/",
+            "feedback": "1800-233-5500"
+        },
+        {
+            "id": 24,
+            "name": "Bihar Student Credit Card Scheme",
+            "category": "Education",
+            "state": "Bihar",
+            "tags": [
+                "education loan",
+                "Bihar",
+                "higher education",
+                "student"
+            ],
+            "is_new": false,
+            "launch_date": "2016-10-02",
+            "details": "Bihar state government scheme providing education loans up to ₹4 lakh at 0% interest for students pursuing higher education after Class XII.",
+            "benefits": "Education loan up to ₹4 lakh at 0% interest for general students (1% for girls, divyang, and transgender students).",
+            "eligibility": "Bihar domicile, having passed Class XII from a recognized institution, pursuing higher technical/professional education.",
+            "exclusions": "Students who have already availed an education loan from a bank.",
+            "application_process": "Apply online at 7nishchay-yuvaupmission.bihar.gov.in.",
+            "application_process_steps": {
+                "step_1": "Visit the MNSSBY portal (7nishchay).",
+                "step_2": "Register and fill the application form.",
+                "step_3": "Upload Class XII certificate, admission letter, and ID proof.",
+                "step_4": "Verify at the nearest DRCC (District Registration cum Counselling Centre).",
+                "step_5": "Card is issued and loan disbursed to institution directly."
+            },
+            "documents_required": [
+                "Aadhaar Card",
+                "Class XII Marksheet",
+                "College Admission Letter",
+                "Domicile Certificate",
+                "Bank Passbook"
+            ],
+            "faq": [
+                {
+                    "q": "What courses are covered?",
+                    "a": "All UG/PG/Polytechnic courses from accredited institutions."
+                }
+            ],
+            "sources_and_references": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+            "apply_link": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+            "feedback": "1800-345-6444"
+        },
+        {
+            "id": 25,
+            "name": "PM eVIDYA",
+            "category": "Education",
+            "state": "Central",
+            "tags": [
+                "digital education",
+                "e-learning",
+                "DIKSHA",
+                "school"
+            ],
+            "is_new": true,
+            "launch_date": "2020-05-17",
+            "details": "A multi-mode access initiative for providing digital education to school students, covering DTH TV channels, radio, and online platforms like DIKSHA.",
+            "benefits": "Free access to digital content on DIKSHA, one TV channel per class (Class 1-12) via PM eVIDYA, and radio lessons.",
+            "eligibility": "All students, especially those in remote areas without internet access.",
+            "exclusions": "None.",
+            "application_process": "Access via DIKSHA app/website, or tune to specific Swayam Prabha channels on DTH.",
+            "application_process_steps": {
+                "step_1": "Download the DIKSHA app or visit diksha.gov.in.",
+                "step_2": "Select your class and subject.",
+                "step_3": "Access lessons, practice materials, and assessments for free."
+            },
+            "documents_required": [
+                "None required for basic access."
+            ],
+            "faq": [
+                {
+                    "q": "Is internet required for PM eVIDYA?",
+                    "a": "No, content is also available on DTH TV and radio."
+                }
+            ],
+            "sources_and_references": "https://diksha.gov.in/",
+            "apply_link": "https://diksha.gov.in/",
+            "feedback": "1800-889-3511"
+        }
+    ]
+}

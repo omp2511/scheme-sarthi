@@ -1,0 +1,615 @@
+{
+  "total_schemes_fetched": 20,
+  "category": "Agriculture and Farmers Welfare",
+  "source": "https://www.myscheme.gov.in/",
+  "schemes": [
+    {
+      "id": 1,
+      "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "details": "A central sector scheme providing income support to all landholding farmers' families in the country to supplement their financial needs for procuring various inputs.",
+      "benefits": "Financial benefit of ₹6,000 per year per family, payable in three equal installments of ₹2,000 every four months directly into bank accounts via DBT.",
+      "eligibility": "All landholding farmers' families who have cultivable land holding in their names.",
+      "exclusions": "Institutional land holders; families with members who are: current/former constitutional post holders, former/current ministers, mayors, or district panchayat chairpersons; serving/retired government employees (excluding multi-tasking staff/Class IV/Group D); pensioners receiving ₹10,000+ monthly; income tax payers; professionals like Doctors, Engineers, Lawyers.",
+      "application_process": "Online via PM-Kisan portal or through Common Service Centers (CSCs). Self-registration is available on the 'Farmers Corner' of the official website.",
+      "application_process_steps": {
+        "step_1": "Visit the official PM-Kisan portal (pmkisan.gov.in).",
+        "step_2": "Click on 'New Farmer Registration' in the Farmers Corner.",
+        "step_3": "Enter Aadhaar Number and select the State/District.",
+        "step_4": "Fill in the personal details, land record details (Khasra/Khata number), and bank account info.",
+        "step_5": "Upload scanned copies of land documents and identity proof.",
+        "step_6": "Submit and save the application. Acknowledge the registration ID for tracking."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Landholding papers (Khata/Khasra/Survey Number)",
+        "Bank Passbook/Account Details"
+      ],
+      "faq": [
+        {
+          "q": "Is the scheme for small farmers only?",
+          "a": "No, it covers all landholding farmer families regardless of the size of land."
+        }
+      ],
+      "sources_and_references": "https://pmkisan.gov.in/",
+      "apply_link": "https://pmkisan.gov.in/RegistrationFormNew.aspx",
+      "feedback": "Available via helpdesk at pmkisan-ict@gov.in"
+    },
+    {
+      "id": 2,
+      "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "details": "Government-sponsored crop insurance scheme that integrates multiple stakeholders on a single platform to provide insurance cover against failure of crops.",
+      "benefits": "Financial support to farmers suffering crop loss/damage due to unforeseen events. Farmers pay a low premium: 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+      "eligibility": "All farmers including sharecroppers and tenant farmers growing notified crops in notified areas.",
+      "exclusions": "Losses due to war, nuclear risks, malicious damage, and other preventable risks. Theft or grazing by domestic animals.",
+      "application_process": "Apply through the PMFBY portal, banks, or Insurance Company representatives within 10 days of the cut-off date.",
+      "application_process_steps": {
+        "step_1": "Go to the PMFBY portal and click on 'Farmer Corner'.",
+        "step_2": "Login with your mobile number or create a new guest account.",
+        "step_3": "Select the State, Scheme (PMFBY), and Season (Kharif/Rabi).",
+        "step_4": "Fill in the bank details, land information, and the crop to be insured.",
+        "step_5": "Upload the Sowing Certificate and Land Records.",
+        "step_6": "Pay the insurance premium online via Net Banking/Debit Card/Wallet."
+      },
+      "documents_required": [
+        "Aadhaar Number",
+        "Land Records (RoR)",
+        "Sowing Certificate",
+        "Canceled Cheque"
+      ],
+      "faq": [
+        {
+          "q": "What is the time limit for reporting localized calamity?",
+          "a": "Within 72 hours of the event."
+        }
+      ],
+      "sources_and_references": "https://pmfby.gov.in/",
+      "apply_link": "https://pmfby.gov.in/farmerLogin",
+      "feedback": "Toll-free 1800-180-1551"
+    },
+    {
+      "id": 3,
+      "name": "Sub-Mission on Agriculture Mechanization (SMAM)",
+      "details": "Aims to increase the reach of farm mechanization to small and marginal farmers and regions where availability of farm power is low.",
+      "benefits": "Subsidies ranging from 40% to 50% for purchasing tractors, power tillers, harvesters, etc. Up to 80% for Custom Hiring Centers.",
+      "eligibility": "Individual farmers, SHGs, FPOs, and Cooperative Societies.",
+      "exclusions": "Farmers who have already availed machinery subsidy in the last 10 years for the same item.",
+      "application_process": "Online registration on the SMAM portal (agrimachinery.nic.in).",
+      "application_process_steps": {
+        "step_1": "Visit the agrimachinery.nic.in portal.",
+        "step_2": "Select 'Registration' and choose the 'Farmer' category.",
+        "step_3": "Enter Aadhaar details and generate OTP for authentication.",
+        "step_4": "Complete the profile by adding bank details and land details.",
+        "step_5": "Select the desired machinery and upload the quotation from an authorized dealer.",
+        "step_6": "Submit the application and wait for the 'Pre-Sanction' letter before purchase."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Passport Photo",
+        "Bank Passbook",
+        "Land Possession Certificate"
+      ],
+      "faq": [
+        {
+          "q": "Is the subsidy the same for all states?",
+          "a": "It varies slightly; North Eastern states get 90:10 funding."
+        }
+      ],
+      "sources_and_references": "https://agrimachinery.nic.in/",
+      "apply_link": "https://agrimachinery.nic.in/Index/Registration",
+      "feedback": "Online tracking available on portal."
+    },
+    {
+      "id": 4,
+      "name": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+      "details": "A government-backed pension scheme providing old-age social security to Small and Marginal Farmers (SMF).",
+      "benefits": "A monthly pension of ₹3,000 on attaining the age of 60 years. Central Government contributes an equal amount to the pension fund.",
+      "eligibility": "Small and Marginal Farmers with cultivable land up to 2 hectares; age between 18 and 40 years.",
+      "exclusions": "Farmers covered under NPS, ESIC, or EPFO; high-income categories; institutional landholders.",
+      "application_process": "Registration through Common Service Centers (CSCs) or self-enrollment on the portal.",
+      "application_process_steps": {
+        "step_1": "Visit the nearest CSC or the Maandhan portal.",
+        "step_2": "Provide Aadhaar and bank details for authentication.",
+        "step_3": "The initial contribution is paid in cash to the CSC VLE or through auto-debit.",
+        "step_4": "Farmer signs the auto-debit mandate for monthly contributions.",
+        "step_5": "A unique Pension Card (Kisan Pension Number) is generated."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Savings Bank Account Passbook",
+        "Land Records"
+      ],
+      "faq": [
+        {
+          "q": "Can the spouse receive pension after farmer's death?",
+          "a": "Yes, the spouse is entitled to 50% of the pension as family pension."
+        }
+      ],
+      "sources_and_references": "https://maandhan.in/pmkmy",
+      "apply_link": "https://maandhan.in/pmkmy",
+      "feedback": "1800-267-6888"
+    },
+    {
+      "id": 5,
+      "name": "Soil Health Card (SHC) Scheme",
+      "details": "Aims to help farmers improve productivity through judicious use of inputs by providing soil nutrient status.",
+      "benefits": "Free soil testing once every two years; recommendations on fertilizers and soil amendments.",
+      "eligibility": "All farmers across the country.",
+      "exclusions": "None for active farmers.",
+      "application_process": "Soil samples are collected by state agriculture officials or through the SHC mobile app.",
+      "application_process_steps": {
+        "step_1": "Register as a farmer on the SHC mobile app or portal.",
+        "step_2": "Submit soil samples to the nearest Soil Testing Lab (STL).",
+        "step_3": "Lab enters results into the centralized portal.",
+        "step_4": "Farmer receives the Soil Health Card via the portal or at the village level."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Mobile Number",
+        "Farm location details"
+      ],
+      "faq": [
+        {
+          "q": "Is there a fee for soil testing?",
+          "a": "No, it is a free service provided by the government."
+        }
+      ],
+      "sources_and_references": "https://soilhealth.dac.gov.in/",
+      "apply_link": "https://soilhealth.dac.gov.in/farmer-registration",
+      "feedback": "Contact nearest Krishi Vigyan Kendra (KVK)."
+    },
+    {
+      "id": 6,
+      "name": "Kisan Credit Card (KCC)",
+      "details": "A credit delivery mechanism that provides timely and adequate credit to farmers for their cultivation and other needs.",
+      "benefits": "Low interest rates (effectively 4% with prompt repayment subvention); flexible repayment based on harvest seasons.",
+      "eligibility": "All farmers, including tenant farmers, sharecroppers, and SHGs.",
+      "exclusions": "Wilful defaulters or those without valid land cultivation rights.",
+      "application_process": "Applications can be submitted at any commercial, rural, or cooperative bank.",
+      "application_process_steps": {
+        "step_1": "Visit the bank branch or official bank website.",
+        "step_2": "Fill out the KCC application form with land and crop details.",
+        "step_3": "Submit ID proof, address proof, and landholding documents.",
+        "step_4": "Bank verifies documents and carries out field verification.",
+        "step_5": "KCC is issued with a specific credit limit for 5 years."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Land Record (7/12, RoR)",
+        "Passport size photos",
+        "Voter ID / PAN"
+      ],
+      "faq": [
+        {
+          "q": "Is collateral required for KCC?",
+          "a": "No collateral is required for loans up to ₹1.6 lakh."
+        }
+      ],
+      "sources_and_references": "https://www.rbi.org.in/",
+      "apply_link": "https://www.pmkisan.gov.in/ApplyForKcc.aspx",
+      "feedback": "Contact the branch manager or lead bank office."
+    },
+    {
+      "id": 7,
+      "name": "Agriculture Infrastructure Fund (AIF)",
+      "details": "A financing facility for investment in viable projects for post-harvest management infrastructure and community farming assets.",
+      "benefits": "3% interest subvention per annum on loans up to ₹2 crore; credit guarantee coverage under CGTMSE.",
+      "eligibility": "Farmers, FPOs, PACS, Marketing Cooperative Societies, and Agri-entrepreneurs.",
+      "exclusions": "Projects not related to post-harvest management or community assets.",
+      "application_process": "Completely online through the AIF portal.",
+      "application_process_steps": {
+        "step_1": "Register on the AIF portal (agriinfra.dac.gov.in).",
+        "step_2": "Upload a Detailed Project Report (DPR).",
+        "step_3": "Application is verified by the Central PMU.",
+        "step_4": "Verified application is forwarded to the selected bank for loan sanction.",
+        "step_5": "Sanction and disbursal of loan by the bank."
+      },
+      "documents_required": [
+        "DPR",
+        "PAN Card",
+        "Aadhaar Card",
+        "Land ownership/lease documents"
+      ],
+      "faq": [
+        {
+          "q": "How long is the interest subvention available?",
+          "a": "It is available for a maximum period of 7 years."
+        }
+      ],
+      "sources_and_references": "https://agriinfra.dac.gov.in/",
+      "apply_link": "https://agriinfra.dac.gov.in/Home/Login",
+      "feedback": "helpdesk-agriinfra@gov.in"
+    },
+    {
+      "id": 8,
+      "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+      "details": "Promotes organic farming through a cluster-based approach to improve soil health and produce chemical-free food.",
+      "benefits": "Financial assistance of ₹50,000 per hectare for 3 years, of which ₹31,000 is directly given to farmers for organic inputs.",
+      "eligibility": "Farmers in clusters of 20 hectares in a compact block; max landholding of 2 hectares per farmer.",
+      "exclusions": "Individual farmers not part of a cluster.",
+      "application_process": "Carried out offline through Regional Councils and state agriculture departments.",
+      "application_process_steps": {
+        "step_1": "Farmers form a group (cluster) and express interest to Regional Councils.",
+        "step_2": "Councils prepare an Annual Action Plan.",
+        "step_3": "Plan is approved by the Ministry and funds released to the State.",
+        "step_4": "Farmers register on the PGS-India portal for organic certification.",
+        "step_5": "Incentives are distributed through the cluster head/regional council."
+      },
+      "documents_required": [
+        "Aadhaar Number",
+        "Land Records",
+        "Bank Details",
+        "Cluster formation documents"
+      ],
+      "faq": [
+        {
+          "q": "What is PGS-India?",
+          "a": "It is a decentralized organic certification system based on trust and local participation."
+        }
+      ],
+      "sources_and_references": "https://pgsindia-ncof.gov.in/",
+      "apply_link": "https://pgsindia-ncof.gov.in/",
+      "feedback": "Contact the State Nodal Officer for Organic Farming."
+    },
+    {
+      "id": 9,
+      "name": "Pradhan Mantri Krishi Sinchayee Yojana - Per Drop More Crop (PDMC)",
+      "details": "Focuses on improving water use efficiency at the farm level through micro-irrigation technologies like drip and sprinkler systems.",
+      "benefits": "Financial assistance up to 55% for small/marginal farmers and 45% for other farmers for micro-irrigation installation.",
+      "eligibility": "All farmers owning land; cooperative societies and SHGs are also eligible.",
+      "exclusions": "Farmers who have availed micro-irrigation subsidy in the last 7 years.",
+      "application_process": "Online application through the state-specific agricultural portal.",
+      "application_process_steps": {
+        "step_1": "Visit the state's Horticulture/Agriculture portal.",
+        "step_2": "Fill in the farmer profile and land details.",
+        "step_3": "Select the vendor/agency for micro-irrigation installation.",
+        "step_4": "Upload required land and identity documents.",
+        "step_5": "Verification by department official and issuance of pre-sanction.",
+        "step_6": "Installation and post-verification before subsidy release."
+      },
+      "documents_required": [
+        "7/12 Extract / Land Record",
+        "Aadhaar Card",
+        "Canceled Cheque",
+        "Soil/Water test report (if applicable)"
+      ],
+      "faq": [
+        {
+          "q": "Can I install drip for all crops?",
+          "a": "Yes, it is highly recommended for horticulture, sugarcane, and broad-spaced crops."
+        }
+      ],
+      "sources_and_references": "https://pmksy.gov.in/",
+      "apply_link": "https://pmksy.gov.in/",
+      "feedback": "1800-180-1551"
+    },
+    {
+      "id": 10,
+      "name": "e-NAM (National Agriculture Market)",
+      "details": "An online trading platform for agricultural commodities in India to facilitate better price discovery.",
+      "benefits": "Access to a national market; transparent bidding process; direct online payment; access to real-time price info.",
+      "eligibility": "All farmers, traders, and FPOs registered in e-NAM mandis.",
+      "exclusions": "Mandis not yet integrated into the e-NAM network.",
+      "application_process": "Registration on the e-NAM portal or mobile app.",
+      "application_process_steps": {
+        "step_1": "Visit enam.gov.in and click on 'Register'.",
+        "step_2": "Select 'Farmer' as registration type.",
+        "step_3": "Provide mobile number and verify via OTP.",
+        "step_4": "Fill in personal details, mandi details, and bank account info.",
+        "step_5": "Mandi Secretary/Admin verifies the profile for activation."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Bank Passbook / Canceled Cheque",
+        "Mobile Number"
+      ],
+      "faq": [
+        {
+          "q": "Is there a registration fee?",
+          "a": "No, registration on e-NAM is free of cost."
+        }
+      ],
+      "sources_and_references": "https://enam.gov.in/",
+      "apply_link": "https://enam.gov.in/web/register/farmer-registration",
+      "feedback": "1800-270-0224"
+    },
+    {
+      "id": 11,
+      "name": "National Livestock Mission (NLM)",
+      "details": "Focuses on entrepreneurship development and breed improvement in poultry, sheep, goat, and piggery.",
+      "benefits": "50% capital subsidy (up to ₹50 lakh) for setting up breeding farms and fodder units.",
+      "eligibility": "Individual entrepreneurs, SHGs, FPOs, and JLGs.",
+      "exclusions": "Commercial dairy units (covered under other schemes).",
+      "application_process": "Online through the NLM Udyami Mitra portal.",
+      "application_process_steps": {
+        "step_1": "Register on the nlm.udyamimitra.in portal.",
+        "step_2": "Upload DPR, land documents, and PAN details.",
+        "step_3": "State Implementing Agency (SIA) scrutinizes the application.",
+        "step_4": "Loan sanction from the bank and recommendation to SLEC.",
+        "step_5": "Central Government approval and release of subsidy."
+      },
+      "documents_required": [
+        "DPR",
+        "PAN Card",
+        "Aadhaar Card",
+        "Land documents (ownership/lease)"
+      ],
+      "faq": [
+        {
+          "q": "What is the subsidy for a poultry unit?",
+          "a": "50% subsidy up to ₹25 lakh for a parent farm of 1000 birds."
+        }
+      ],
+      "sources_and_references": "https://nlm.udyamimitra.in/",
+      "apply_link": "https://nlm.udyamimitra.in/",
+      "feedback": "support-nlm@gov.in"
+    },
+    {
+      "id": 12,
+      "name": "National Food Security Mission (NFSM)",
+      "details": "Aims to increase production of rice, wheat, pulses, and oilseeds through productivity enhancement.",
+      "benefits": "Subsidized seeds, machinery, and cluster demonstrations of improved technologies.",
+      "eligibility": "Farmers in identified districts; preference to small, marginal, and SC/ST farmers.",
+      "exclusions": "Non-food crops.",
+      "application_process": "Beneficiaries are selected through the District Level Executive Committee (DLEC).",
+      "application_process_steps": {
+        "step_1": "Contact the Block Agriculture Officer or District ATMA office.",
+        "step_2": "Submit an application for specific inputs like seeds or machinery.",
+        "step_3": "Verification of land and eligibility by local officials.",
+        "step_4": "Distribution of inputs or subsidy release through DBT."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Land Record",
+        "Caste Certificate (if applicable)"
+      ],
+      "faq": [
+        {
+          "q": "Which crops are covered under NFSM?",
+          "a": "Rice, Wheat, Pulses, Coarse Cereals, and Oilseeds."
+        }
+      ],
+      "sources_and_references": "https://www.nfsm.gov.in/",
+      "apply_link": "https://www.nfsm.gov.in/",
+      "feedback": "Contact the District Agriculture Officer."
+    },
+    {
+      "id": 13,
+      "name": "PM Formalisation of Micro Food Processing Enterprises (PMFME)",
+      "details": "Provides financial, technical, and business support for micro food processing units.",
+      "benefits": "Credit-linked subsidy of 35% (max ₹10 lakh). Seed capital of ₹40,000 for SHG members.",
+      "eligibility": "Existing micro food processing units; individuals, SHGs, and FPOs.",
+      "exclusions": "Large scale industries; non-food items.",
+      "application_process": "Online via the PMFME portal.",
+      "application_process_steps": {
+        "step_1": "Register on the PMFME portal.",
+        "step_2": "Fill out the online application form and upload DPR.",
+        "step_3": "District Resource Person (DRP) assists in finalizing the application.",
+        "step_4": "Lending bank evaluates the project and sanctions the loan.",
+        "step_5": "Subsidy is released after the unit starts operation."
+      },
+      "documents_required": [
+        "PAN Card",
+        "Aadhaar Card",
+        "DPR",
+        "Bank Statement"
+      ],
+      "faq": [
+        {
+          "q": "What is the One District One Product (ODOP) focus?",
+          "a": "The scheme prioritizes processing of products specific to each district for better marketing."
+        }
+      ],
+      "sources_and_references": "https://pmfme.mofpi.gov.in/",
+      "apply_link": "https://pmfme.mofpi.gov.in/",
+      "feedback": "support-pmfme@mofpi.gov.in"
+    },
+    {
+      "id": 14,
+      "name": "National Mission for Sustainable Agriculture (NMSA) - RAD",
+      "details": "Rainfed Area Development (RAD) focuses on Integrated Farming Systems (IFS) for climate resilience.",
+      "benefits": "Subsidy for crop-livestock integration, orchard development, and water harvesting structures.",
+      "eligibility": "Farmers in rainfed areas; focus on clusters.",
+      "exclusions": "Irrigated areas already covered under other schemes.",
+      "application_process": "Cluster-based selection by the State Agriculture Department.",
+      "application_process_steps": {
+        "step_1": "Apply through the I-Khedut or state-equivalent portal.",
+        "step_2": "Select 'Rainfed Area Development' under the NMSA component.",
+        "step_3": "Upload land and ID proofs.",
+        "step_4": "Field verification by the Technical Support Agency (TSA).",
+        "step_5": "Approval and fund release based on project progress."
+      },
+      "documents_required": [
+        "7/12 Extract",
+        "Aadhaar Card",
+        "Bank Passbook"
+      ],
+      "faq": [
+        {
+          "q": "What is Integrated Farming?",
+          "a": "Combining crops with animals, trees, and other farm activities to diversify risk."
+        }
+      ],
+      "sources_and_references": "https://nmsa.dac.gov.in/",
+      "apply_link": "https://nmsa.dac.gov.in/",
+      "feedback": "Contact the District Nodal Officer (NMSA)."
+    },
+    {
+      "id": 15,
+      "name": "Mission for Integrated Development of Horticulture (MIDH)",
+      "details": "Holistic growth of the horticulture sector including fruits, vegetables, and aromatic plants.",
+      "benefits": "Assistance for nurseries, cold storage, and protected cultivation (poly-houses).",
+      "eligibility": "Individual farmers, SHGs, and cooperatives.",
+      "exclusions": "Commercial units without proper land title.",
+      "application_process": "Online/Offline through the State Horticulture Department.",
+      "application_process_steps": {
+        "step_1": "Apply on the State Horticulture portal.",
+        "step_2": "Submit technical project report for high-value infrastructure.",
+        "step_3": "Site inspection by the Horticulture Extension Officer.",
+        "step_4": "Administrative approval for the project.",
+        "step_5": "Post-completion inspection and subsidy release."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Land ownership record",
+        "Quotation for machinery/infrastructure"
+      ],
+      "faq": [
+        {
+          "q": "Are poly-houses covered?",
+          "a": "Yes, poly-houses and net-houses receive significant subsidies under protected cultivation."
+        }
+      ],
+      "sources_and_references": "https://midh.gov.in/",
+      "apply_link": "https://midh.gov.in/",
+      "feedback": "Contact the State Horticulture Mission Director."
+    },
+    {
+      "id": 16,
+      "name": "Agricultural Marketing Infrastructure (AMI)",
+      "details": "A sub-scheme of ISAM to create scientific storage and marketing infrastructure.",
+      "benefits": "Back-ended capital subsidy ranging from 25% to 33% of the project cost.",
+      "eligibility": "Farmers, FPOs, and private entrepreneurs.",
+      "exclusions": "Projects in mandis already receiving central funds.",
+      "application_process": "Credit-linked through NABARD or commercial banks.",
+      "application_process_steps": {
+        "step_1": "Submit a project proposal to a commercial or cooperative bank.",
+        "step_2": "Bank sanctions the loan and submits a claim to NABARD.",
+        "step_3": "NABARD inspects the project site.",
+        "step_4": "Subsidy is kept in a 'Subsidy Reserve Fund' account and adjusted against the loan later."
+      },
+      "documents_required": [
+        "Bank Sanction Letter",
+        "Project Report",
+        "PAN Card",
+        "Aadhaar Card"
+      ],
+      "faq": [
+        {
+          "q": "Can I build a godown under this?",
+          "a": "Yes, scientific storage (godowns) is a primary component."
+        }
+      ],
+      "sources_and_references": "https://dmi.gov.in/",
+      "apply_link": "https://dmi.gov.in/",
+      "feedback": "Contact the Regional Office of DMI or NABARD."
+    },
+    {
+      "id": 17,
+      "name": "Kisan Sarathi",
+      "details": "A digital interface solution for farmers to receive personalized advisories from scientists.",
+      "benefits": "Real-time query resolution; access to climate/weather alerts; audio/video based consultation.",
+      "eligibility": "All Indian farmers.",
+      "exclusions": "None.",
+      "application_process": "Registration via the Kisan Sarathi portal or mobile app.",
+      "application_process_steps": {
+        "step_1": "Visit the Kisan Sarathi website or download the app.",
+        "step_2": "Register with mobile number and select local KVK.",
+        "step_3": "Upload details of existing crops and farm history.",
+        "step_4": "Submit queries through voice, text, or images.",
+        "step_5": "Receive responses from assigned scientists."
+      },
+      "documents_required": [
+        "Mobile Number",
+        "Basic Identity Info"
+      ],
+      "faq": [
+        {
+          "q": "Is the advisory service free?",
+          "a": "Yes, it is a free service provided by ICAR."
+        }
+      ],
+      "sources_and_references": "https://kisansarathi.icar.gov.in/",
+      "apply_link": "https://kisansarathi.icar.gov.in/",
+      "feedback": "kisansarathi@icar.gov.in"
+    },
+    {
+      "id": 18,
+      "name": "Rashtriya Krishi Vikas Yojana (RKVY-RAFTAAR)",
+      "details": "Provides flexibility and autonomy to states to plan and execute agriculture development programs.",
+      "benefits": "Project-based funding for infrastructure, value addition, and incubation for agri-startups.",
+      "eligibility": "Farmers, FPOs, and Agri-entrepreneurs.",
+      "exclusions": "Non-notified agricultural activities.",
+      "application_process": "State-led; farmers apply through district offices.",
+      "application_process_steps": {
+        "step_1": "Check the State Agriculture Department website for open RKVY calls.",
+        "step_2": "Submit an individual or group project proposal.",
+        "step_3": "Review by the State Level Sanctioning Committee (SLSC).",
+        "step_4": "Execution of project and phased fund release."
+      },
+      "documents_required": [
+        "Detailed Project Report",
+        "Land Record",
+        "Aadhaar Card"
+      ],
+      "faq": [
+        {
+          "q": "What is RAFTAAR?",
+          "a": "It stands for Remunerative Approaches for Agriculture and Allied Sectors Rejuvenation."
+        }
+      ],
+      "sources_and_references": "https://rkvy.nic.in/",
+      "apply_link": "https://rkvy.nic.in/",
+      "feedback": "Contact the State RKVY Nodal Agency."
+    },
+    {
+      "id": 19,
+      "name": "National Bamboo Mission (NBM)",
+      "details": "Promotes the growth of the bamboo sector through area expansion and market linkages.",
+      "benefits": "Subsidy for bamboo plantations (₹1 lakh/ha) and primary processing units.",
+      "eligibility": "Individual farmers and entrepreneurs.",
+      "exclusions": "Illegal cultivation on forest lands.",
+      "application_process": "Apply via the State Bamboo Mission office.",
+      "application_process_steps": {
+        "step_1": "Submit application to the District Forest/Agriculture Office.",
+        "step_2": "Verification of land suitability for bamboo.",
+        "step_3": "Approval of plantation plan.",
+        "step_4": "Distribution of quality planting material or financial assistance."
+      },
+      "documents_required": [
+        "Aadhaar Card",
+        "Land document",
+        "Soil suitability certificate"
+      ],
+      "faq": [
+        {
+          "q": "Is bamboo considered a tree?",
+          "a": "No, it has been removed from the 'Tree' category on private lands to encourage harvest and sale."
+        }
+      ],
+      "sources_and_references": "https://nbm.nic.in/",
+      "apply_link": "https://nbm.nic.in/",
+      "feedback": "Contact the State Bamboo Mission Director."
+    },
+    {
+      "id": 20,
+      "name": "Agri-Clinics and Agri-Business Centres (ACABC)",
+      "details": "Promotes entrepreneurship among agriculture graduates to provide extension services to farmers.",
+      "benefits": "45-day free residential training; back-ended composite subsidy (36% to 44%) on bank loans.",
+      "eligibility": "Graduates in agriculture and allied subjects; diploma holders.",
+      "exclusions": "Non-agriculture graduates.",
+      "application_process": "Online application for training and subsequent bank loan.",
+      "application_process_steps": {
+        "step_1": "Apply for training at the ACABC portal (acabc.gov.in).",
+        "step_2": "Complete the 45-day training at a designated Nodal Training Institute (NTI).",
+        "step_3": "Prepare a business plan and apply for a bank loan.",
+        "step_4": "Subsidy claim is filed by the bank with NABARD after loan disbursal."
+      },
+      "documents_required": [
+        "Degree/Diploma Certificate",
+        "Aadhaar Card",
+        "Project Report",
+        "Experience Certificate"
+      ],
+      "faq": [
+        {
+          "q": "Who provides the training?",
+          "a": "The training is managed by MANAGE (Hyderabad) through NTIs across India."
+        }
+      ],
+      "sources_and_references": "https://www.acabc.gov.in/",
+      "apply_link": "https://www.acabc.gov.in/Training/Application",
+      "feedback": "acabc-manage@gov.in"
+    }
+  ]
+  
+}
